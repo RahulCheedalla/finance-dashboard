@@ -1,4 +1,4 @@
-# Finance Dashboard API
+# Finance Dashboard API — by Rahul Cheedalla
 
 A role-based finance records management backend built entirely on **Node.js 22 built-in modules** — zero npm dependencies.
 
