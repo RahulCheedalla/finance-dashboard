@@ -1,0 +1,12 @@
+{
+  "name": "finance-dashboard-api",
+  "version": "1.0.0",
+  "description": "Role-based finance dashboard backend — zero npm dependencies, Node.js 22 built-ins only",
+  "main": "index.js",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "license": "MIT"
+}

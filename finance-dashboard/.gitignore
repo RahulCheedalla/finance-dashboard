@@ -1,0 +1,6 @@
+finance.db
+*.db-shm
+*.db-wal
+node_modules/
+.env
+.DS_Store
